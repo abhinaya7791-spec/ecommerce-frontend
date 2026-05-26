@@ -14,7 +14,8 @@ function Login({ setIsLoggedIn }) {
     try {
 
       await axios.post(
-        "http://localhost:5000/api/auth/login",
+      "https://ecommerce-backend-rojs.onrender.com/api/auth/login"
+
         {
           username,
           password,
